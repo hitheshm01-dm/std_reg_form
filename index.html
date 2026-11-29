@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        form {
+            background-color:lightcyan;
+            width: 600px;
+            padding: 20px;
+            border-radius: 10px;
+            margin: auto;
+        }
+
+        .row {
+            display: grid;
+            grid-template-columns: 150px 1fr;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .row input[type="text"],
+        .row input[type="date"],
+        .row input[type="tel"],
+        .row input[type="email"],
+        .row input[type="password"],
+        .row select,
+        .row textarea {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .name {
+            display: grid;
+            grid-template-columns: 150px 1fr 20px 1fr;
+            align-items: center;
+        }
+
+        .gender,
+        .department {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .button {
+            text-align: center;
+        }
+
+        .forgot {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body style="background-color:white;">
+
+<center><h1>Student Registration Form</h1></center>
+
+<form>
+
+    <div class="row">
+        <label>Roll no. :</label>
+        <input type="text">
+    </div>
+
+    <div class="name">
+        <label>Student name :</label>
+        <input type="text" placeholder="First Name">
+        <span>-</span>
+        <input type="text" placeholder="Last Name">
+    </div>
+    <br>
+
+    <div class="row">
+        <label>Father's name :</label>
+        <input type="text">
+    </div>
+
+    <div class="row">
+        <label>Date of birth :</label>
+        <input type="date">
+    </div>
+
+    <div class="row">
+        <label>Mobile no. :</label>
+        <input type="tel">
+    </div>
+
+    <div class="row">
+        <label>Email id :</label>
+        <input type="email">
+    </div>
+
+    <div class="row">
+        <label>Password :</label>
+        <input type="password">
+    </div>
+
+    <div class="row">
+        <label>Gender :</label>
+        <div class="gender">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+        </div>
+    </div>
+
+    <div class="row">
+        <label>Department :</label>
+        <div class="department">
+            <input type="checkbox"> CSE
+            <input type="checkbox"> IT
+            <input type="checkbox"> ECE
+            <input type="checkbox"> Civil
+            <input type="checkbox"> Mech
+        </div>
+    </div>
+
+    <div class="row">
+        <label>Course :</label>
+        <select>
+            <option>Select Current Course's</option>
+        </select>
+    </div>
+
+    <div class="row">
+        <label>Student photo :</label>
+        <input type="file">
+    </div>
+
+    <div class="row">
+        <label>City :</label>
+        <input type="text">
+    </div>
+
+    <div class="row">
+        <label>Address :</label>
+        <textarea rows="4"></textarea>
+    </div>
+
+    <div class="button">
+        <input type="submit" value="Register">
+    </div>
+
+    <div class="forgot">
+        <a href="#">Forgot Password?</a>
+    </div>
+
+</form>
+
+</body>
+</html>
